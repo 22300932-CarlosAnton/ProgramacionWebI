@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astronomía en 60 Segundos</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- AOS (Animate On Scroll) -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar fijo -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#inicio">
+                <span class="logo-icon">⭐</span>
+                ASTRONOMÍA EN 60 SEGUNDOS
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#descubrimientos">Descubrimientos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#curiosidades">Curiosidades</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#videos">Videos</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-section">
+        <div class="stars"></div>
+        <div class="stars2"></div>
+        <div class="stars3"></div>
+        
+        <div class="container hero-content">
+            <div class="text-center" data-aos="zoom-in">
+                <div class="hero-circle">
+                    <div class="hero-symbol">☉</div>
+                    <h1 class="hero-title">ASTRONOMÍA</h1>
+                    <h2 class="hero-subtitle">EN 60 SEGUNDOS</h2>
+                </div>
+                <p class="hero-description mt-4">Descubre los secretos del universo en menos de un minuto</p>
+                <a href="#descubrimientos" class="btn btn-custom mt-4">Explorar el Cosmos</a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Descubrimientos Section -->
+    <section id="descubrimientos" class="discoveries-section py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5" data-aos="fade-up">
+                DESCUBRIMIENTOS IMPACTANTES
+            </h2>
+
+
+            <!-- Descubrimiento 1 -->
+            <div class="discovery-card" data-aos="fade-right">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <div class="discovery-image-container">
+                            <img src="https://i.blogs.es/d0ec3c/ton-618/1200_900.jpeg" alt="Agujero Negro" class="discovery-image">
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="discovery-content">
+                            <h3 class="discovery-title">EL AGUJERO NEGRO MÁS BRILLANTE</h3>
+                            <p class="discovery-text">
+                                En 2024, astrónomos descubrieron el agujero negro más brillante jamás visto, TON-618, 
+                                con una masa de 17-19 mil millones de soles. Este monstruo cósmico consume 
+                                el equivalente a un sol COMPLETO cada día, siendo 500 billones de veces 
+                                más brillante que nuestro sol.
+                            </p>
+                            <div class="discovery-badge">🌌 Descubrimiento 2024</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Descubrimiento 2 -->
+            <div class="discovery-card" data-aos="fade-left">
+                <div class="row align-items-center">
+                    <div class="col-md-6 order-md-2">
+                        <div class="discovery-image-container">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/b/b7/Artist’s_impression_of_the_system_with_the_most_massive_stellar_black_hole_in_our_galaxy_%28eso2408a%29.jpg" alt="Via Lactea" class="discovery-image">
+                        </div>
+                    </div>
+                    <div class="col-md-6 order-md-1">
+                        <div class="discovery-content">
+                            <h3 class="discovery-title">GAIA BH3: EL GIGANTE OSCURO</h3>
+                            <p class="discovery-text">
+                                En 2024, el satélite Gaia descubrió el agujero negro estelar más masivo 
+                                de la Vía Láctea: Gaia BH3, con 33 masas solares. Este gigante dormido 
+                                está a solo 1,926 años luz de distancia y es un remanente de las primeras 
+                                estrellas del universo.
+                            </p>
+                            <div class="discovery-badge">🕳️ Récord Galáctico</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Descubrimiento 3 -->
+            <div class="discovery-card" data-aos="fade-right">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <div class="discovery-image-container">
+                            <img src="https://assets.science.nasa.gov/content/dam/science/missions/webb/science/2024/04/STScI-01HW67PCJZQ5SK68C3EPCAEVCC.jpg" alt="Nebulosa" class="discovery-image">
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="discovery-content">
+                            <h3 class="discovery-title">JAMES WEBB: NUEVA ERA</h3>
+                            <p class="discovery-text">
+                                El telescopio James Webb captó la atmósfera de un exoplaneta a 280 años 
+                                luz: WASP-43 b tiene un lado diurno despejado, uno nocturno nublado y 
+                                vientos ecuatoriales de 8,000 km/h. Es el primer mapa meteorológico 
+                                completo de un mundo alienígena.
+                            </p>
+                            <div class="discovery-badge">🌍 Exoplanetas</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Descubrimiento 4 -->
+            <div class="discovery-card" data-aos="fade-left">
+                <div class="row align-items-center">
+                    <div class="col-md-6 order-md-2">
+                        <div class="discovery-image-container">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhxnHCNEKd2KmoDO_iIXraMrUAz27hO66GBQ&s" alt="Luna" class="discovery-image">
+                        </div>
+                    </div>
+                    <div class="col-md-6 order-md-1">
+                        <div class="discovery-content">
+                            <h3 class="discovery-title">PRIMERA IMAGEN DE UN AGUJERO NEGRO</h3>
+                            <p class="discovery-text">
+                                En 2019, el Event Horizon Telescope capturó la primera imagen directa 
+                                de un agujero negro en M87, a 55 millones de años luz. Esta "sombra" 
+                                confirmó las predicciones de Einstein y abrió una nueva ventana al universo.
+                            </p>
+                            <div class="discovery-badge">📸 Imagen Histórica</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Descubrimiento 5 -->
+            <div class="discovery-card" data-aos="fade-right">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <div class="discovery-image-container">
+                            <img src="https://content.nationalgeographic.com.es/medio/2023/12/01/magnetosphere-rendition_0ade9aaa_231201094746_800x437.jpg" alt="Aurora" class="discovery-image">
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="discovery-content">
+                            <h3 class="discovery-title">TORMENTA SOLAR HISTÓRICA 2024</h3>
+                            <p class="discovery-text">
+                                En mayo de 2024, una tormenta geomagnética G5 iluminó los cielos con 
+                                auroras visibles hasta en Cuba, México, India y Namibia. Fue la más 
+                                intensa en 20 años, captada por millones de cámaras en todo el mundo.
+                            </p>
+                            <div class="discovery-badge">☀️ Fenómeno Solar</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Curiosidades Section -->
+    <section id="curiosidades" class="curiosities-section py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5" data-aos="fade-up">
+                CURIOSIDADES CÓSMICAS
+            </h2>
+
+
+            <div class="row g-4 justify-content-center">
+                <!-- Curiosidad 1 -->
+                <div class="col-md-6 col-lg-4" data-aos="flip-left">
+                    <div class="curiosity-card">
+                        <div class="curiosity-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1614728263952-84ea256f9679?w=600" alt="Estrellas" class="curiosity-image">
+                            <div class="curiosity-number">1</div>
+                        </div>
+                        <div class="curiosity-content">
+                            <h4 class="curiosity-title">Más Estrellas que Arena</h4>
+                            <p class="curiosity-text">
+                                Hay más estrellas en el universo observable que granos de arena en 
+                                TODAS las playas del planeta Tierra. Se estiman 10^24 estrellas versus 
+                                10^18-10^20 granos de arena.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Curiosidad 2 -->
+                <div class="col-md-6 col-lg-4" data-aos="flip-left" data-aos-delay="100">
+                    <div class="curiosity-card">
+                        <div class="curiosity-image-wrapper">
+                            <img src="https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2009/11/centro-de-la-galaxia.jpg?w=1200&quality=70&strip=all&ssl=1" alt="Nube Espacial" class="curiosity-image">
+                            <div class="curiosity-number">2</div>
+                        </div>
+                        <div class="curiosity-content">
+                            <h4 class="curiosity-title">Nube de Ron y Frambuesa</h4>
+                            <p class="curiosity-text">
+                                En el centro de la Vía Láctea existe una nube gigante que huele a ron 
+                                y sabe a frambuesa (etil formato). Otra nube cercana contiene suficiente 
+                                alcohol etílico para 300,000 pintas de cerveza por persona durante mil millones de años.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Curiosidad 3 -->
+                <div class="col-md-6 col-lg-4" data-aos="flip-left" data-aos-delay="200">
+                    <div class="curiosity-card">
+                        <div class="curiosity-image-wrapper">
+                            <img src="https://plus.nasa.gov/wp-content/uploads/2023/08/NICER-neutrones-desde-la-Estacion-Espacial-Internacional_Horizontal-Hero-16_9-Without-Title.png" alt="Neutron Star" class="curiosity-image">
+                            <div class="curiosity-number">3</div>
+                        </div>
+                        <div class="curiosity-content">
+                            <h4 class="curiosity-title">Una Cucharadita Pesa Billones</h4>
+                            <p class="curiosity-text">
+                                Una sola cucharadita de material de una estrella de neutrones pesaría 
+                                más de un billón de kilogramos, más que toda la población humana junta. 
+                                Para alcanzar esa densidad, la humanidad entera cabría en un cubo de azúcar.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Curiosidad 4 -->
+                <div class="col-md-6 col-lg-4" data-aos="flip-left">
+                    <div class="curiosity-card">
+                        <div class="curiosity-image-wrapper">
+                            <img src="https://www.mundoprimaria.com/wp-content/uploads/2022/03/Planeta-Venus.jpg" alt="Venus" class="curiosity-image">
+                            <div class="curiosity-number">4</div>
+                        </div>
+                        <div class="curiosity-content">
+                            <h4 class="curiosity-title">Un Día Más Largo que un Año</h4>
+                            <p class="curiosity-text">
+                                En Venus, un día (243 días terrestres) es más largo que un año (225 días 
+                                terrestres). Además, Venus gira al revés, por lo que el Sol sale por el 
+                                oeste y se pone por el este.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Curiosidad 5 -->
+                <div class="col-md-6 col-lg-4" data-aos="flip-left" data-aos-delay="100">
+                    <div class="curiosity-card">
+                        <div class="curiosity-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1532693322450-2cb5c511067d?w=600" alt="Luna Limon" class="curiosity-image">
+                            <div class="curiosity-number">5</div>
+                        </div>
+                        <div class="curiosity-content">
+                            <h4 class="curiosity-title">La Luna Tiene Forma de Limón</h4>
+                            <p class="curiosity-text">
+                                A pesar de su apariencia redonda, la Luna tiene forma de limón con polos 
+                                aplanados y protuberancias en el ecuador. Esta forma se creó durante 
+                                interacciones gravitacionales con la Tierra poco después de su formación.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Videos Section -->
+    <section id="videos" class="videos-section py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5" data-aos="fade-up">
+                VIDEOS FASCINANTES
+            </h2>
+            <p class="text-center mb-5" style="font-size: 1.1rem; color: rgba(224, 217, 240, 0.8);">
+                Explora los misterios del cosmos con estos fascinantes videos de astronomía
+            </p>
+
+            <div class="row g-4">
+                <!-- Video 1 -->
+                <div class="col-lg-4 col-md-6" data-aos="zoom-in">
+                    <div class="video-card">
+                        <div class="video-wrapper">
+                            <iframe 
+                                src="https://www.youtube.com/embed/2jDrULvfMHg" 
+                                title="Mundos Insólitos del Sistema Solar"
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen
+                                class="video-iframe">
+                            </iframe>
+                        </div>
+                        <div class="video-content">
+                            <h4 class="video-title">7 Datos que te volarán la cabeza 🤯</h4>
+                            <p class="video-description">
+                                Descubre las cosas mas insólitas e increibles que se esconden en nuestro universo.
+                            </p>
+                            <div class="video-badge">😲 Increíble</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video 2 -->
+                <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="video-card">
+                        <div class="video-wrapper">
+                            <iframe 
+                                src="https://www.youtube.com/embed/VIH-9j_26ss" 
+                                title="Descubrimientos del Telescopio Hubble"
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen
+                                class="video-iframe">
+                            </iframe>
+                        </div>
+                        <div class="video-content">
+                            <h4 class="video-title">¿Cuánto sabes de Astonomía? 🤔</h4>
+                            <p class="video-description">
+                                Aquí encontrarás unas preguntas para poner a prueba tus conocimientos sobre la astronomía.
+                            </p>
+                            <div class="video-badge">❓ ¿Podrás responder todas?</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video 3 -->
+                <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="video-card">
+                        <div class="video-wrapper">
+                            <iframe 
+                                src="https://www.youtube.com/embed/2R3xoCBtGfw" 
+                                title="Viaje por el Universo en 4K"
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen
+                                class="video-iframe">
+                            </iframe>
+                        </div>
+                        <div class="video-content">
+                            <h4 class="video-title">Teorías del Universo</h4>
+                            <p class="video-description">
+                                En este video encontrarás algunas teorías acerca del Universo, desde su origen hasta su posible fin.
+                            </p>
+                            <div class="video-badge">🌌 ¿Cuál es la tuya?</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer py-4">
+        <div class="container text-center">
+            <p class="mb-0">Astronomía en 60 Segundos | Explorando el Universo | 22300932</p>
+            <div class="social-icons mt-3">
+                <span class="footer-icon">🌟</span>
+                <span class="footer-icon">🌙</span>
+                <span class="footer-icon">⭐</span>
+                <span class="footer-icon">🪐</span>
+                <span class="footer-icon">🌌</span>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <script src="script.js"></script>
+</body>
+</html>
